@@ -20,3 +20,5 @@ gets the account invested in the strongest names within half a day.
 Run it with `node main.ts`; it speaks the agent-fun/bars-replay/v1 protocol
 on stdin/stdout through the vendored SDK in `vendor/makefun-bars.ts`. It is
 deterministic: no clock, no randomness, no network.
+
+Entered in the [make.fun bounty](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e).
