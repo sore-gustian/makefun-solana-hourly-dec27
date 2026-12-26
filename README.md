@@ -22,3 +22,7 @@ on stdin/stdout through the vendored SDK in `vendor/makefun-bars.ts`. It is
 deterministic: no clock, no randomness, no network.
 
 Entered in the [make.fun bounty](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e).
+
+[![make.fun](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-3554cf3e)
+[![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/sore-gustian/makefun-solana-hourly-dec27/rank.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-3554cf3e)
+[![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/sore-gustian/makefun-solana-hourly-dec27/reward.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-3554cf3e)
